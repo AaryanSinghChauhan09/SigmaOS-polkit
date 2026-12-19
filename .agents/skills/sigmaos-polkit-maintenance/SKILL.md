@@ -1,6 +1,6 @@
 ---
 name: sigmaos-polkit-maintenance
-description: Maintain SigmaOS-polkit (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-polkit (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-polkit Maintenance & Parity Skill
