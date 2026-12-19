@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 //! polkit — inspect SigmaOS polkit policy, localauthority, and rules.
 //!
 //! Usage:
