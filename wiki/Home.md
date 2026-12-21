@@ -1,10 +1,10 @@
 # SigmaOS-polkit
 
-No GitHub description is set; component scope remains unclassified
+Polkit action and defaults authorization model
 
 ## Overview
 
-`SigmaOS-polkit` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-polkit` — Polkit action and defaults authorization model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

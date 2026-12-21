@@ -1,6 +1,6 @@
 # SigmaOS-polkit Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Polkit action and defaults authorization model
 
 ## Component contract
 
