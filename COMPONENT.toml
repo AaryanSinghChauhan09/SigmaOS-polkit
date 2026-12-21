@@ -7,7 +7,7 @@ description = "Polkit action and defaults authorization model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-polkit"]
 depends_on = []
 
 [maturity]
