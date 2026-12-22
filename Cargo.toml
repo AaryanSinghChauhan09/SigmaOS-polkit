@@ -3,7 +3,7 @@ name = "sigmaos_polkit"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS polkit component SigmaOS-native component"
+description = "Polkit action and defaults authorization model"
 
 [lib]
 name = "sigmaos_polkit"
