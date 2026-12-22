@@ -4,7 +4,7 @@ Polkit action and defaults authorization model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-polkit`
 - **Maturity:** Implemented
 - **Language:** rust
 
