@@ -162,6 +162,19 @@ impl DesktopConfig {
     }
 }
 
+/// Backwards-compatible component handle (kept for existing callers/tests).
+#[derive(Debug, Default)]
+pub struct Component;
+
+impl Component {
+    /// Create the component handle.
+    pub fn new() -> Self {
+        Self
+    }
+}
+
+pub mod polkit;
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -223,16 +236,3 @@ mod tests {
         assert!(matches!(c.exec_once("  "), Err(DesktopError::EmptyExec)));
     }
 }
-
-/// Backwards-compatible component handle (kept for existing callers/tests).
-#[derive(Debug, Default)]
-pub struct Component;
-
-impl Component {
-    /// Create the component handle.
-    pub fn new() -> Self {
-        Self
-    }
-}
-
-pub mod polkit;
