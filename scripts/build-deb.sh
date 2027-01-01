@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: polkit action and defaults authorization model
- polkit action and defaults authorization model
+ SigmaOS component: polkit action and defaults authorization model
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
