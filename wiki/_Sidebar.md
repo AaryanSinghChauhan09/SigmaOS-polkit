@@ -1,6 +1,7 @@
 ## SigmaOS-polkit
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-polkit — Development Plan
 - [polkit_Wiki](polkit_Wiki.md) — SigmaOS-polkit Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-polkit — Regression Matrix
 - [SIGMAOS-POLKIT_Wiki](SIGMAOS-POLKIT_Wiki.md) — SigmaOS-SigmaOS-polkit Component Wiki
