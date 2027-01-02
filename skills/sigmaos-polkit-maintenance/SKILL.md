@@ -45,7 +45,14 @@ Use this skill whenever modifying `SigmaOS-polkit` code, tests, manifests, or do
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
+- **Zero Hardcoded Secrets:** Hold credentials in env vars or `SigmaOS-secret-manager`; enforce `0700` dirs and `0600` secret/state files.
+- **Least Privilege & Isolation:** Fail closed on auth, signature, or policy parse errors; reject symlinks and path traversal.
+- **Hardening Parity:** Maintain AppArmor/seccomp/Landlock/nftables parity with production debug modes disabled by default.
+
+### SigmaOS & Debian Engineering Principles
+- **Architecture & Design:** SOLID (SRP, OCP, LSP, ISP, DIP), GRASP, Separation of Mechanism & Policy, Law of Demeter, CQS/CQRS, Composition over Inheritance, Gall's Law, Power of Ten, Deutsch Limit, and Rule of Three.
+- **Code Quality & Safety:** `#![forbid(unsafe_code)]`, `#![deny(clippy::all)]`, DRY/KISS/YAGNI, Boy Scout Rule, Zero-Copy where practical, Fail-Fast errors, Secure Defaults, and SigmaOS-only identity (`GPL-3.0-or-later`).
+- **Testing & CI/CD:** Deterministic unit + `tests/` CLI integration tests following Arrange-Act-Assert (AAA) and FIRST, including failure-path tests.
 
 
 ### 3.3 Build & Test Commands
